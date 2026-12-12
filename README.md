@@ -2,7 +2,7 @@
 
 A football-themed UI edition of [Squishy Chess](https://github.com/Lanthanum89/squishy-chess), for little champions. Visual inspiration: [T1D Football Academy](https://github.com/Lanthanum89/t1d-football-academy).
 
-Same chess rules, computer difficulty levels, friend mode, undo, promotion, game persistence, keyboard controls, responsive layouts and offline support. Blue moves first; Orange moves second. No accounts or analytics.
+Same chess rules, five computer difficulty levels (Sleepy to Master) powered by the shared [chess-engine](https://github.com/Lanthanum89/chess-engine) package, friend mode, undo, promotion, game persistence, keyboard controls, responsive layouts and offline support. Blue moves first; Orange moves second. No accounts or analytics.
 
 ## Run
 
